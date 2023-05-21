@@ -4,9 +4,7 @@
 * [Frontend](https://github.com/atomicai/whooshui)
 * [AI](https://github.com/atomicai/whooshai)
 
-# Алгоритмы решения
-* [Dijkstra](https://github.com/atomicai/dijkstra)
-
 # Техническая информация
+* [Алгоритмы решения](https://github.com/atomicai/whoosh/wiki/Algorithms)
 * [Инфраструктура](https://github.com/atomicai/whoosh/wiki/Infrastructure)
 * [Как общаемся в очередях?](https://github.com/atomicai/whoosh/wiki/Interface)
