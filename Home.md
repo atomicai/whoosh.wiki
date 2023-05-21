@@ -26,4 +26,4 @@ docker-compose -f docker-compose.yml up -d
 * [Что лежит в RethinkDB](https://github.com/atomicai/whoosh/wiki/RethinkDB)
 
 # Meeting Notes
-* [21 May](https://github.com/atomicai/whoosh/wiki/Notes/#may21)
+* [21 May](https://github.com/atomicai/whoosh/wiki/Notes#21-may)
