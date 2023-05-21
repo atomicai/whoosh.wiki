@@ -6,7 +6,7 @@
 
 > `Python` https://www.w3schools.com/python/python_json.asp
 
-### ...PathQuery
+# ...PathQuery
 ```json
 {
   "startPoint": {
@@ -21,7 +21,7 @@
 }
 ```
 
-### ...PathResponse
+# ...PathResponse
 ```json
 {
   "path": [
@@ -38,7 +38,7 @@
 }
 ```
 
-### …PathArgs
+# …PathArgs
 ```json
 {
   "startPoint": {
