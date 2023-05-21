@@ -8,5 +8,5 @@
 * [Dijkstra](https://github.com/atomicai/dijkstra)
 
 # Техническая информация
-* [Инфраструктура](https://github.com/atomicai/whoosh/wiki/Interface)
+* [Инфраструктура](https://github.com/atomicai/whoosh/wiki/Infrastructure)
 * [Как общаемся в очередях?](https://github.com/atomicai/whoosh/wiki/Interface)
