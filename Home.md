@@ -1,1 +1,3 @@
-Welcome to the whoosh wiki!
+# Whoosh
+
+[Как общаемся в очередях?](https://github.com/atomicai/whoosh/wiki/Interface)
