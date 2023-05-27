@@ -44,17 +44,10 @@
   "startPoint": {
     "lat": 55.0,
     "lon": 37.0,
-    "metaInfo": {
-      "dummy": 0.5,
-    },
   },
   "endPoint": {
     "lat": 55.1,
     "lon": 37.1,
-    "metaInfo": {
-      "dummy": 0.1,
-    },
   },
-  "metaInfo": {???}
   "userId": "1",
 }
