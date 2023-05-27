@@ -46,17 +46,16 @@
 }
 ```
 
-## …PathArgs
+## …RerankQuery
 (только для AI очереди)
 ```json
 {
-  "startPoint": {
-    "lat": 55.0,
-    "lon": 37.0,
-  },
-  "endPoint": {
-    "lat": 55.1,
-    "lon": 37.1,
-  },
-  "userId": "1",
+  "ready": false,
+}
+
+## …RerankResponse
+(только для AI очереди)
+```json
+{
+  "ready": true,
 }
