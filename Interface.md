@@ -1,3 +1,5 @@
+# Очереди
+
 Отправляем и принимаем JSON свернутый в строку. Как?
 
 > `Go` https://www.sohamkamani.com/golang/json/
@@ -12,7 +14,7 @@
 * Star...
 * AI
 
-# ...PathQuery
+## ...PathQuery
 ```json
 {
   "startPoint": {
@@ -27,7 +29,7 @@
 }
 ```
 
-# ...PathResponse
+## ...PathResponse
 ```json
 {
   "path": [
@@ -44,7 +46,8 @@
 }
 ```
 
-# …PathArgs
+## …PathArgs
+(только для AI очереди)
 ```json
 {
   "startPoint": {
