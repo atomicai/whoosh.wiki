@@ -1,9 +1,10 @@
 # Инфраструктура
 
 ## Дейкстра
-Схема [https://miro.com/app/board/uXjVMLL9svM=](https://miro.com/app/board/uXjVMLL9svM=)
+Схема сверху [https://miro.com/app/board/uXjVMLL9svM=](https://miro.com/app/board/uXjVMLL9svM=)
 
 ## A*
-Схема [https://miro.com/app/board/uXjVMEKpML0=](https://miro.com/app/board/uXjVMEKpML0=)
+Схема посередине [https://miro.com/app/board/uXjVMLL9svM=](https://miro.com/app/board/uXjVMLL9svM=)
 
 ## AI
+Схема снизу [https://miro.com/app/board/uXjVMLL9svM=](https://miro.com/app/board/uXjVMLL9svM=)
