@@ -6,6 +6,12 @@
 
 > `Python` https://www.w3schools.com/python/python_json.asp
 
+Используем три группы очередей
+
+* Dijkstra...
+* Star...
+* AI
+
 # ...PathQuery
 ```json
 {
