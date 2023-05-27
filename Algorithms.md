@@ -43,4 +43,5 @@
 
 > Это общая идея. Улучшения приветствуются.
 
-## Схема в Miro как устроен граф [https://miro.com/app/board/uXjVMG5AZaY=](https://miro.com/app/board/uXjVMG5AZaY=)
+## Схема в Miro
+Схема без математики [https://miro.com/app/board/uXjVMG5AZaY=](https://miro.com/app/board/uXjVMG5AZaY=)
