@@ -9,16 +9,9 @@
 ## Как запускать?
 ``` bash
 git clone git@github.com:atomicai/whoosh.git
-cd whoosh
-# *положить rabbitmq.conf*
-docker-compose -f docker-compose.yml build
-docker-compose -f docker-compose.yml up -d
-cd ..
 git clone git@github.com:atomicai/whooshui.git
 cd whoosh
-# *положить .env*
-docker-compose -f docker-compose.yml build
-docker-compose -f docker-compose.yml up -d
+docker-compose up -d
 ```
 
 ## Техническая информация
