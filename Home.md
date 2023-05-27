@@ -1,5 +1,7 @@
 # Whoosh
 
+[ЛЦТ](https://leaders2023.innoagency.ru/)
+
 # Остальные репозитории
 * [Frontend](https://github.com/atomicai/whooshui)
 * [AI](https://github.com/atomicai/whooshai)
