@@ -52,6 +52,7 @@
 {
   "ready": false,
 }
+```
 
 ## …RerankResponse
 (только для AI очереди)
@@ -59,3 +60,4 @@
 {
   "ready": true,
 }
+```
