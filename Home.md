@@ -25,7 +25,7 @@ docker-compose -f docker-compose.yml up -d
 * [Алгоритмы](https://github.com/atomicai/whoosh/wiki/Algorithms)
 * [Инфраструктура](https://github.com/atomicai/whoosh/wiki/Infrastructure)
 * [Как общаемся в очередях?](https://github.com/atomicai/whoosh/wiki/Interface)
-* [Что лежит в RethinkDB](https://github.com/atomicai/whoosh/wiki/RethinkDB)
+* [Что лежит в RethinkDB?](https://github.com/atomicai/whoosh/wiki/RethinkDB)
 
 # Заметки со встреч
 * [Заметки со встреч](https://github.com/atomicai/whoosh/wiki/Notes)
