@@ -1,4 +1,4 @@
-# Whoosh
+# Whoosh 
 
 [ЛЦТ](https://leaders2023.innoagency.ru/)
 
@@ -27,5 +27,5 @@ docker-compose -f docker-compose.yml up -d
 * [Как общаемся в очередях?](https://github.com/atomicai/whoosh/wiki/Interface)
 * [Что лежит в RethinkDB](https://github.com/atomicai/whoosh/wiki/RethinkDB)
 
-# Meeting Notes
-* [nn May](https://github.com/atomicai/whoosh/wiki/Notes#nn-may)
+# Заметки со встреч
+* [Заметки со встреч](https://github.com/atomicai/whoosh/wiki/Notes)
