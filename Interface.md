@@ -19,13 +19,13 @@
 {
   "startPoint": {
     "lat": 55.0,
-    "lon": 37.0,
+    "lon": 37.0
   },
   "endPoint": {
     "lat": 55.1,
-    "lon": 37.1,
+    "lon": 37.1
   },
-  "userId": "1",
+  "userId": "1"
 }
 ```
 
@@ -35,14 +35,14 @@
   "path": [
     {
       "lat": 55.0,
-      "lon": 37.0,
+      "lon": 37.0
     },
     {
       "lat": 55.1,
-      "lon": 37.1,
+      "lon": 37.1
     },
   ],
-  "userId": "1",
+  "userId": "1"
 }
 ```
 
@@ -50,7 +50,7 @@
 (только для AI очереди)
 ```json
 {
-  "ready": false,
+  "ready": false
 }
 ```
 
@@ -58,6 +58,6 @@
 (только для AI очереди)
 ```json
 {
-  "ready": true,
+  "ready": true
 }
 ```
